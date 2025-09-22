@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Sederhana</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator-container">
+            <h2 class="calculator-title">Kalkulator Sederhana</h2>
+            
+            <div class="input-section">
+                <label class="input-label" for="angka1">Angka Pertama:</label>
+                <input type="number" class="input-field" id="angka1" placeholder="Masukkan angka pertama">
+            </div>
+            
+            <div class="input-section">
+                <label class="input-label" for="angka2">Angka Kedua:</label>
+                <input type="number" class="input-field" id="angka2" placeholder="Masukkan angka kedua">
+            </div>
+            
+            <div class="operator-buttons">
+                <button class="operator-btn" data-operator="+" title="Tambah">
+                    <i class="fas fa-plus"></i>
+                </button>
+                <button class="operator-btn" data-operator="-" title="Kurang">
+                    <i class="fas fa-minus"></i>
+                </button>
+                <button class="operator-btn" data-operator="*" title="Kali">
+                    <i class="fas fa-times"></i>
+                </button>
+                <button class="operator-btn" data-operator="/" title="Bagi">
+                    <i class="fas fa-divide"></i>
+                </button>
+            </div>
+            
+            <div class="result-section" id="resultSection">
+                <div class="result-label"><b>Hasil:</b></div>
+                <p class="result-value" id="resultValue">0</p>
+                <div class="error-message" id="errorMessage">Input tidak valid. Harap masukkan angka yang benar.</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
